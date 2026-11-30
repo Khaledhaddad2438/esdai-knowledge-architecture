@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use or reference ESDAI, please cite this project."
+title: "ESDAI: Evidence-Based Self-Developing Artificial Intelligence"
+abstract: >-
+  ESDAI is an experimental knowledge architecture exploring
+  stable digital concept identities, structured relationships,
+  and evidence-based knowledge evolution.
+authors:
+  - family-names: "Elhaddad"
+    given-names: "Khaled"
+    affiliation: "Independent Researcher"
+version: 0.1.0
+date-released: 2026-12-01
+type: software
+repository-code: "https://github.com/YOUR-USERNAME/esdai-knowledge-architecture"
+keywords:
+  - Artificial Intelligence
+  - Knowledge Representation
+  - Digital Fingerprints
+  - Evidence-Based Reasoning
+  - Knowledge Graphs
+  - Computational Architecture
+license: proprietary
