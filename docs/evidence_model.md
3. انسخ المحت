@@ -1,0 +1,60 @@
+# ESDAI Evidence Model
+
+## 1. Purpose
+
+The ESDAI Evidence Model provides a structured way to associate concepts with experimental observations and evidence records.
+
+Its purpose is to support knowledge evaluation rather than treating every stored statement as established truth.
+
+## 2. Evidence Records
+
+An evidence record may include:
+
+- Experiment identifier.
+- Observation or result.
+- Experimental timestamp.
+- Source or provenance information.
+- Verification state.
+
+These fields help preserve the context in which evidence was recorded.
+
+## 3. Evidence Statuses
+
+The current prototype supports four evidence statuses.
+
+### HYPOTHESIS
+A concept or claim that has not yet received sufficient supporting evidence.
+
+### VERIFIED
+A status assigned to indicate that the concept has been marked as verified within the current system.
+
+This status does not independently prove scientific validity.
+
+### REFUTED
+A status indicating that available evidence has been marked as contradicting the claim.
+
+### CONTESTED
+A status indicating that supporting and contradicting evidence coexist, or that the evidence is disputed.
+
+## 4. Evidence and Concept Identity
+
+Evidence changes must not alter the digital identity of a concept.
+
+A concept can accumulate new experiments and observations while retaining its original fingerprint.
+
+## 5. Evidence Limitations
+
+The current prototype stores and evaluates evidence metadata.
+
+It does not independently reproduce experiments, guarantee source reliability, or establish scientific truth.
+
+## 6. Future Development
+
+Future research may include:
+
+- Evidence weighting.
+- Source reliability assessment.
+- Independent verification workflows.
+- Contradiction resolution.
+- Historical evidence tracking.
+- Confidence and uncertainty representation.
