@@ -1,16 +1,24 @@
+ESDAI - Evidence-Based Self-Developing Artificial Intelligence
 
-Copyright (c) 2026 Khaled Elhaddad
+Copyright (c) 2026
+Khaled Elhaddad – Founder & Architecture Designer
 
-All rights reserved.
+ALL RIGHTS RESERVED.
 
-This repository is made available for technical
-review and research evaluation only.
+This repository and its contents are provided for research,
+documentation, and informational purposes only.
 
-No permission is granted to reproduce, distribute,
-modify, sublicense, or commercially exploit the
-source code or associated intellectual property
-without prior written authorization from the
+No permission is granted to reproduce, redistribute, modify,
+publish, sublicense, or commercially exploit the project's
+protected source code, architecture, documentation, or other
+proprietary materials without prior written permission from
+the copyright holder.
+
+Viewing or accessing this repository does not transfer
+ownership or grant any intellectual property rights.
+
+Any authorized use must be covered by a separate written
+agreement.
+
+For permissions and licensing inquiries, contact the
 copyright holder.
-
-For commercial licensing and partnership inquiries,
-please contact the project founder.
