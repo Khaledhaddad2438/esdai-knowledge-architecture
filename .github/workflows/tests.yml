@@ -1,11 +1,13 @@
-name: ESDAI Automated Tests
+name: ESDAI Core Tests
 
 on:
   push:
-    branches: ["main"]
+    branches: [main]
   pull_request:
-    branches: ["main"]
-  workflow_dispatch:
+    branches: [main]
+
+permissions:
+  contents: read
 
 jobs:
   test:
@@ -18,7 +20,7 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
+          python-version: "3.11"
 
-      - name: Run tests
-        run: python -m unittest discover -s tests -v
+      - name: Run ESDAI Core Tests
+        run: python esdai_core.py
