@@ -1,0 +1,75 @@
+# Contributing to ESDAI
+
+Thank you for your interest in ESDAI.
+
+ESDAI is an experimental research project focused on
+evidence-based knowledge representation and structured
+knowledge evolution.
+
+## 1. Contribution Areas
+
+Contributions and research proposals may focus on:
+
+- Digital concept identity.
+- Fingerprint generation and validation.
+- Knowledge relationship architecture.
+- Evidence evaluation.
+- Compositional inference.
+- Knowledge consistency.
+- Testing and documentation.
+
+## 2. Before Contributing
+
+Please open an issue to describe your proposed change
+before submitting substantial modifications.
+
+Explain:
+
+- The problem being addressed.
+- The proposed solution.
+- Expected technical impact.
+- Possible limitations or risks.
+
+## 3. Technical Standards
+
+Contributions should prioritize:
+
+- Clear and maintainable code.
+- Reproducible tests.
+- Explicit validation.
+- Evidence-based claims.
+- Backward compatibility where possible.
+- Clear documentation of limitations.
+
+## 4. Research Integrity
+
+Contributors should distinguish between:
+
+- Implemented capabilities.
+- Experimental results.
+- Theoretical proposals.
+- Future research objectives.
+
+Unverified claims must not be presented as established results.
+
+## 5. Intellectual Property
+
+Submitting a contribution does not automatically transfer
+ownership of the existing ESDAI project.
+
+Contributions must not include materials that the contributor
+does not have permission to submit.
+
+Any licensing, ownership, or commercial-use arrangement
+must be agreed upon separately in writing.
+
+## 6. Project Attribution
+
+The project founder attribution is:
+
+Khaled Elhaddad – Founder & Architecture Designer
+
+## 7. Contact
+
+For significant research or collaboration proposals,
+please open a GitHub issue or contact the project maintainer.
